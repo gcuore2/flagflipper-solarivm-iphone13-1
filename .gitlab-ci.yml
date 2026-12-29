@@ -1,0 +1,21 @@
+stages:
+  - build
+
+build-ipa:
+  stage: build
+  # Needs a macOS runner with Xcode installed.
+  # Set this tag to match your GitLab macOS runner (e.g. saas-macos-medium-m1).
+  tags:
+    - macos
+  before_script:
+    - xcodebuild -version
+    - if ! command -v ldid >/dev/null 2>&1; then brew install ldid; fi
+  script:
+    - chmod +x scripts/build_ipa.sh
+    - ./scripts/build_ipa.sh
+  artifacts:
+    when: always
+    paths:
+      - build/FlagFlipper.ipa
+      - build/xcodebuild.log
+    expire_in: 1 week
