@@ -482,6 +482,70 @@ static const KRWTargetProfile kProfiles[] = {
         .zeroMapCount = 1,
     },
     {
+        // iPhone 12 mini (iPhone13,1, A14 / H13) on 27.2 (24B119).
+        // Addresses and template bindings imported from the signed lara-f2
+        // Terminus profile for this exact machine/build (lara-f2-profiles
+        // pages.dev profile/iPhone13,1/24B119.json). Not runtime-validated
+        // in this repository.
+        .identifier = "iphone13,1-24B119",
+        .machine = "iPhone13,1",
+        .build = "24B119",
+        .capabilities = KRWCapabilityBootKCRead |
+            KRWCapabilityBootKCWrite |
+            KRWCapabilityUnalignedBufferIO |
+            KRWCapabilityExactRelayRestore |
+            KRWCapabilityArbitraryMappedRead |
+            KRWCapabilityArbitraryMappedWrite |
+            KRWCapabilityCrossQwordIO |
+            KRWCapabilityCrossPageIO |
+            KRWCapabilityNeighborPreserving |
+            KRWCapabilityNoTargetZero |
+            KRWCapabilityPersistentLifecycle,
+        .staticKernelBase = 0xfffffff00700c000ULL,
+        .imageSize = 0x3ef8000ULL,
+        .traceRingBase = 0xfffffff00aec1280ULL,
+        .traceRingCounter = 0xfffffff00aed9280ULL,
+        .scratchBase = 0xfffffff00aed6280ULL,
+        .scratchSize = 0x3000ULL,
+        .textExecBase = 0xfffffff00a194000ULL,
+        .textExecProbeSize = 0x100000ULL,
+        .hostVMInfo64ControlBase = 0xfffffff00acec0f0ULL,
+        .hostVMInfo64DataBase = 0xfffffff00ad7a650ULL,
+        .hostVMInfo64Size = 0x1a0,
+        .bulkReadControlBase = 0xfffffff00acec1e0ULL,
+        .bulkReadDataBase = 0xfffffff00ad7a8ecULL,
+        .bulkReadFlavor = 3,
+        .bulkReadCount = 4,
+        .bulkReadAckControlBase = 0xfffffff00acec118ULL,
+        .bulkReadAckDataBase = 0xfffffff00ad7a7f0ULL,
+        .bulkReadAckFlavor = 5,
+        .bulkReadAckCount = 12,
+        .readPostObjectLinkOffset = 0,
+        .readSinkLowPlane = 235,
+        .readSinkHighPlane = 236,
+        .hwxCPUSubtype = 4,
+        .readTemplate = "read_s4_template",
+        .readTemplateSize = 65536,
+        .readTemplateSHA256 =
+            "33c2fa3e3ec07e7edb7c69f44db9980f0ce341d915b0d82d60f5d037522973a0",
+        .writeTemplate = "write_max_template",
+        .writeTemplateSize = 81920,
+        .writeTemplateSHA256 =
+            "e42142a4703dc6f575eda8ce3b3044a77a4b35b51b22a731455c3585d188e280",
+        .writeLowPlane = 91,
+        .writeHighPlane = 92,
+        .exactBindVectorOffset = 0x160,
+        .exactWriteTemplate = "write_exact6_template",
+        .exactWriteTemplateSize = 81920,
+        .exactWriteTemplateSHA256 =
+            "8c176a4379c7c7ad30558ba5452c3f1f573f7b3bb430ddff48ae14a08cc8b636",
+        .zeroTemplate = "zero_s4_template",
+        .zeroTemplateSize = 65536,
+        .zeroTemplateSHA256 =
+            "6c23e162d4ac06c92fb962f164aa2db35feaef1a6814e0fc3d024ea2a00fdb0a",
+        .zeroMapCount = 1,
+    },
+    {
         // A16 (iPhone15,4) on 27.0.1.  Addresses come from the exact 24A446
         // release kernelcache (sha256
         // b508b34e17ded04ea54c51399bc486592fb75b8d4629b9bf0c30fbc36d0071b2)

@@ -1,0 +1,44 @@
+{
+  "addresses": {
+    "bulk_read_ack_control_base": "0xfffffff00acec118",
+    "bulk_read_ack_data_base": "0xfffffff00ad7a7f0",
+    "bulk_read_control_base": "0xfffffff00acec1e0",
+    "bulk_read_data_base": "0xfffffff00ad7a8ec",
+    "host_vm_info64_control_base": "0xfffffff00acec0f0",
+    "host_vm_info64_data_base": "0xfffffff00ad7a650",
+    "host_vm_info64_size": "0x1a0",
+    "image_size": "0x3ef8000",
+    "scratch_base": "0xfffffff00aed6280",
+    "scratch_size": "0x3000",
+    "static_kernel_base": "0xfffffff00700c000",
+    "text_exec_base": "0xfffffff00a194000",
+    "text_exec_probe_size": "0x100000",
+    "trace_ring_base": "0xfffffff00aec1280",
+    "trace_ring_counter": "0xfffffff00aed9280"
+  },
+  "ane_interface": "com.apple.driver.AppleH13ANEInterface",
+  "build": "24B119",
+  "evidence": {
+    "hwx_cpu_subtype": 4,
+    "read_post_object_link_offset": "0x0",
+    "read_sink_planes": [
+      235,
+      236
+    ],
+    "write_sink_planes": [
+      91,
+      92
+    ],
+    "source": "Imported from the signed lara-f2 profile (https://lara-f2-profiles.pages.dev/v1/profile/iPhone13,1/24B119.json). Not independently runtime-validated in this repo."
+  },
+  "machine": "iPhone13,1",
+  "notes": [
+    "iPhone 12 mini (iPhone13,1, A14 / H13) on 27.2 (24B119). Profile values imported from the signed lara-f2 Terminus profile for this exact machine/build.",
+    "Uses read_s4_template / zero_s4_template with hwx_cpu_subtype 4, write_max_template / write_exact6_template, and the standard 24B156-class bulk-read host_statistics64 slot layout.",
+    "Not runtime-validated in this repository; treat as a candidate profile until confirmed on hardware."
+  ],
+  "runtime_validated": false,
+  "schema": 1,
+  "status": "candidate",
+  "templates_validated": false
+}

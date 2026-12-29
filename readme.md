@@ -21,6 +21,7 @@ Terminus has been tested on these device/build pairs:
 | iPhone 11 Pro (`iPhone12,3`) | 27.2.1 | `24B156` |
 | iPhone SE (2nd generation, `iPhone12,8`) | 27.0.1 | `24A446` |
 | iPhone 12 mini (`iPhone13,1`) | 27.0.1 | `24A446` |
+| iPhone 12 mini (`iPhone13,1`) | 27.2 | `24B119` |
 | iPhone 12 mini (`iPhone13,1`) | 27.2.1 | `24B156` |
 | iPhone SE (2nd generation, `iPhone12,8`) | 27.2.1 | `24B156` |
 | iPhone 15 (`iPhone15,4`) | 27.0.1 | `24A446` |
@@ -28,7 +29,7 @@ Terminus has been tested on these device/build pairs:
 | iPhone 18 Pro (`iPhone19,2`) | 27.0.1 | `24A446` |
 | iPhone Duo (`iPhone19,4`) | 27.1 | `24A94425` |
 
-The `iPhone13,1` / `24A446` and `24B156` profiles were imported from the signed
+The `iPhone13,1` / `24A446`, `24B119` and `24B156` profiles were imported from the signed
 lara-f2 Terminus profiles for those exact machine/build pairs and have not been
 runtime-validated in this repository.
 
