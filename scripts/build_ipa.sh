@@ -37,7 +37,7 @@ if ! command -v ldid >/dev/null 2>&1; then
   echo "ERROR: ldid not installed. Install with: brew install ldid" >&2
   exit 1
 fi
-ldid -S "$PWD/build/Payload/Terminus.app/Terminus"
+ldid -Ssrc/entitlements.plist "$PWD/build/Payload/Terminus.app/Terminus"
 (cd "$PWD/build" && /usr/bin/zip -qry FlagFlipper.ipa Payload)
 
 echo
